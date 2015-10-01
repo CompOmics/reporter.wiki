@@ -2,6 +2,13 @@
 
 ---
 
+**Changes in Reporter 0.1.3 (October 1. 2015):**
+
+ * LIBRARY UPDATE: Updated PeptideShaker to version 1.0.6.
+ * LIBRARY UPDATE: Updated utilities to version 4.0.10.
+
+---
+
 **Changes in Reporter 0.1.2 (September 23. 2015):**
 
  * BUG FIX: If all proteins are removed by the protein filter, all proteins are now shown instead.
