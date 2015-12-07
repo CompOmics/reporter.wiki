@@ -2,6 +2,13 @@
 
 ---
 
+**Changes in Reporter 0.2.1 (December 7. 2015):**
+
+* LIBRARY UPDATE: Updated PeptideShaker to version 1.2.2.
+* LIBRARY UPDATE: Updated utilities to version 4.1.15.
+
+----
+
 **Changes in Reporter 0.2.0 (December 2. 2015):**
 
 * BUG FIX: Fixed issues that could occur for peptides without modifications.
