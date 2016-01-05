@@ -2,7 +2,7 @@
 
 ---
 
-**Changes in Reporter 0.2.5 (January 5. 2015):**
+**Changes in Reporter 0.2.5 (January 5. 2016):**
 
 * FEATURE IMPROVEMENT: Improved the handling of missing mgf and FASTA files. 
 
