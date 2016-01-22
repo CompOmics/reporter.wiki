@@ -2,7 +2,7 @@
 
 ---
 
-**Changes in Reporter 0.2.9 (Coming soon...):**
+**Changes in Reporter 0.2.9 (January 22. 2016):**
 
 * BUG FIX: Fixed an issue that resulted in the tool not starting if a custom Java home was set and it could not be found.
 
