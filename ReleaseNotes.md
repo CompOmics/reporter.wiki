@@ -2,6 +2,15 @@
 
 ---
 
+**Changes in Reporter 0.2.9 (Coming soon...):**
+
+* BUG FIX: Fixed an issue that resulted in the tool not starting if a custom Java home was set and it could not be found.
+
+* LIBRARY UPDATE: Updated PeptideShaker to version 1.5.0.
+* LIBRARY UPDATE: Updated utilities to version 4.3.16.
+
+---
+
 **Changes in Reporter 0.2.8 (January 15. 2016):**
 
 * FEATURE IMPROVEMENT: Improved the handling of low memory.
