@@ -2,7 +2,7 @@
 
 ---
 
-**Changes in Reporter 0.3.1 (Coming soon...):**
+**Changes in Reporter 0.3.1 (April 1. 2016):**
 
 * BUG FIX: Fixed bugs in the modification type for "Dimethylation of peptide N-term 2H(4)" and "Dimethylation of peptide N-term".
 
