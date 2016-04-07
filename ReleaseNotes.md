@@ -4,6 +4,13 @@
 
 **Changes in Reporter 0.3.1 (April 1. 2016):**
 
+**Changes in Reporter 0.3.2 (April 7. 2016):**
+
+* LIBRARY UPDATE: Updated PeptideShaker to version 1.9.3.
+* LIBRARY UPDATE: Updated utilities to version 4.5.11.
+
+---
+
 * BUG FIX: Fixed bugs in the modification type for "Dimethylation of peptide N-term 2H(4)" and "Dimethylation of peptide N-term".
 
 * LIBRARY UPDATE: Updated PeptideShaker to version 1.9.1.
