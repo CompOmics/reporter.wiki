@@ -2,6 +2,12 @@
 
 ---
 
+**Changes in Reporter 0.7.16 (November 30. 2018):**
+
+* BUG FIX: Removed the unused methods_file option from the command line.
+
+----
+
 **Changes in Reporter 0.7.15 (November 18. 2018):**
 
 * LIBRARY UPDATE: Updated PeptideShaker to version 1.16.35.
