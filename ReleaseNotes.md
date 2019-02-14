@@ -2,6 +2,12 @@
 
 ---
 
+**Changes in Reporter 0.7.17 (February 14. 2019):**
+
+* BUG FIX: Fixed a bug in the ReporterCLI command line where the supported options had gotten mixed up with the ReportCLI options.
+
+----
+
 **Changes in Reporter 0.7.16 (November 30. 2018):**
 
 * BUG FIX: Removed the unused methods_file option from the command line.
