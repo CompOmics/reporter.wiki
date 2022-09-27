@@ -5,7 +5,7 @@
 **Changes in Reporter 0.9.11 (September 27. 2022):**
 
 * LIBRARY UPDATE: Updated PeptideShaker to version 2.2.12.
-* LIBRARY UPDATE: Updated utilities to version 5.0.46, updating from http to https in the software setup dialogs.
+* LIBRARY UPDATE: Updated utilities to version 5.0.47, updating from http to https in the software setup dialogs.
 
 ----
 
