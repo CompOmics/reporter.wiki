@@ -2,6 +2,14 @@
 
 ---
 
+**Changes in Reporter 0.12.2 (November 29. 2023):**
+
+* FEATURE IMPROVEMENT: Fixed a bug in parsing organism names with trailing parenthesis information.
+* LIBRARY UPDATE: Updated PeptideShaker to version 3.0.3.
+* LIBRARY UPDATE: Updated utilities to version 5.1.5.
+
+---
+
 **Changes in Reporter 0.12.1 (November 29. 2023):**
 
 * FEATURE IMPROVEMENT: Updated Ensembl to version 110 and Ensembl Genomes to version 57.
