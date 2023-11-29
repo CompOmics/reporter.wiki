@@ -2,6 +2,14 @@
 
 ---
 
+**Changes in Reporter 0.12.1 (November 29. 2023):**
+
+* FEATURE IMPROVEMENT: Updated Ensembl to version 110 and Ensembl Genomes to version 57.
+* LIBRARY UPDATE: Updated PeptideShaker to version 3.0.2.
+* LIBRARY UPDATE: Updated utilities to version 5.1.4.
+
+---
+
 **Changes in Reporter 0.12.0 (September 28. 2023):**
 
 * LIBRARY UPDATE: Updated PeptideShaker to version 3.0.0.
