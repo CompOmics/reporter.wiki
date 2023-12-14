@@ -2,6 +2,13 @@
 
 ---
 
+**Changes in Reporter 0.12.3 (December 14. 2023):**
+
+* LIBRARY UPDATE: Updated PeptideShaker to version 3.0.4.
+* LIBRARY UPDATE: Updated utilities to version 5.1.6.
+
+---
+
 **Changes in Reporter 0.12.2 (November 29. 2023):**
 
 * BUG FIX: Fixed a bug in parsing organism names with trailing parenthesis information.
