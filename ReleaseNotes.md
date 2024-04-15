@@ -2,6 +2,13 @@
 
 ---
 
+**Changes in Reporter 0.12.6 (April 15. 2024):**
+
+* LIBRARY UPDATE: Updated PeptideShaker to version 3.0.8.
+* LIBRARY UPDATE: Updated utilities to version 5.1.11.
+
+---
+
 **Changes in Reporter 0.12.5 (April 12. 2024):**
 
 * FEATURE IMPROVEMENT: Added support for larger spectrum files.
