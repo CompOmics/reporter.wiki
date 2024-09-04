@@ -2,6 +2,13 @@
 
 ---
 
+**Changes in Reporter 0.12.7 (September 4. 2024):**
+
+* LIBRARY UPDATE: Updated PeptideShaker to version 3.0.9.
+* LIBRARY UPDATE: Updated utilities to version 5.1.14.
+
+---
+
 **Changes in Reporter 0.12.6 (April 15. 2024):**
 
 * LIBRARY UPDATE: Updated PeptideShaker to version 3.0.8.
